@@ -69,6 +69,34 @@
      ]
     },
     {
+     "titol": "Un nou paper per al músic",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Al Romanticisme, el compositor ja no és un empleat d'una cort o d'una església. Ha de guanyar-se la vida venent partitures, fent concerts, ensenyant o escrivint crítica musical. Això li dona més llibertat, però també més inseguretat. Neix la imatge del <strong>geni incomprès</strong>, que crea per necessitat interior i no per encàrrec, i que de vegades viu en la pobresa."
+      },
+      {
+       "tipus": "p",
+       "html": "També neix el concepte d'<strong>obra mestra</strong> i de <strong>repertori</strong>: per primera vegada, el públic vol escoltar obres del passat, com les simfonies de Beethoven, i no només novetats. Les sales de concert i les orquestres estables, com la Filharmònica de Viena (1842), comencen a programar els «clàssics»."
+      }
+     ]
+    },
+    {
+     "titol": "Petit i gran",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Una de les paradoxes del Romanticisme és que les obres es fan alhora molt <strong>grans</strong> i molt <strong>petites</strong>. D'una banda, simfonies i òperes de més d'una hora, amb orquestres immenses; de l'altra, peces de piano o cançons d'un o dos minuts, íntimes, per tocar a casa. Les dues coses responen al mateix desig: expressar emocions intenses, tant les col·lectives com les més personals."
+      },
+      {
+       "tipus": "p",
+       "html": "Els romàntics també estimaven la <strong>literatura</strong>: molts compositors eren grans lectors i escriptors, i la seva música s'inspira en Goethe, Shakespeare, Byron o Victor Hugo."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -153,6 +181,39 @@
      ]
     },
     {
+     "titol": "Com escoltar un lied",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "En un lied, el poema és el punt de partida. Abans d'escoltar-lo, convé llegir la traducció del text i demanar-se: qui parla? On som? Què sent el personatge? Després, escoltant, fixau-vos en com la música respon a cada una d'aquestes preguntes:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "El <strong>piano</strong> crea l'escenari: un riu, un cavall, una roda de filar, la neu.",
+        "La <strong>melodia</strong> segueix el ritme i l'accentuació de les paraules.",
+        "Els <strong>canvis de tonalitat</strong> (de major a menor o al revés) assenyalen canvis d'emoció.",
+        "La <strong>introducció</strong> i la <strong>conclusió</strong> del piano (el postludi) ens diuen què passa abans i després del poema."
+       ]
+      }
+     ]
+    },
+    {
+     "titol": "Els grans cicles",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Schubert va escriure dos cicles de lieder sobre poemes de Wilhelm Müller: <em>La bella molinera</em> (1823), la història d'un jove que s'enamora de la filla d'un moliner, i <em>Viatge d'hivern</em> (1827), vint-i-quatre cançons sobre un caminant solitari que fuig en ple hivern després d'un desengany amorós. És una de les obres més colpidores del Romanticisme."
+      },
+      {
+       "tipus": "p",
+       "html": "Després de Schubert, el lied va continuar amb Robert Schumann, Brahms, Hugo Wolf i Mahler, que el va portar a l'orquestra. També Clara Schumann i Fanny Mendelssohn en van escriure de molt bells, tot i que moltes de les seves cançons es van publicar sota el nom del marit o del germà."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -232,6 +293,43 @@
      ]
     },
     {
+     "titol": "Com era el piano romàntic",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Entre el piano de Mozart i el de Liszt hi ha una gran diferència. Al llarg del segle XIX el piano guanya:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "Un <strong>marc de ferro</strong>, que permet cordes més tenses i un so molt més potent, capaç d'omplir una sala de concerts.",
+        "Més extensió: de cinc octaves a set i escaig.",
+        "El <strong>doble escapament</strong>, inventat per Sébastien Érard (1821), que permet repetir una nota molt ràpidament.",
+        "Un ús cada vegada més important del <strong>pedal</strong>, que fa ressonar les cordes i crea una boira de so."
+       ]
+      },
+      {
+       "tipus": "p",
+       "html": "Els pianos es fabricaven industrialment, i el piano es va convertir en un símbol de l'estatus de les famílies burgeses, com ho seria més tard el televisor."
+      }
+     ]
+    },
+    {
+     "titol": "Chopin a Mallorca",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "L'hivern de 1838-1839, Chopin i George Sand van arribar a Mallorca buscant un clima suau per a la salut del compositor, que tenia tuberculosi. Van llogar unes cel·les a la Cartoixa de Valldemossa. L'hivern va ser plujós i fred, els mallorquins desconfiaven d'aquella parella no casada i de la tos de Chopin, i a més el piano que esperaven va trigar setmanes a arribar. Mentrestant, Chopin treballava amb un piano mallorquí de lloguer."
+      },
+      {
+       "tipus": "p",
+       "html": "Allà va acabar els <strong>24 Preludis op. 28</strong>, un en cada tonalitat, com El clavecí ben temperat de Bach, que admirava. George Sand va escriure després el llibre <em>Un hivern a Mallorca</em>, no gaire amable amb els mallorquins. Avui a Valldemossa es poden visitar les cel·les i se celebra un festival Chopin."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -290,6 +388,34 @@
         "<strong>Niccolò Paganini</strong> (1782-1840), violinista italià, tocava amb una tècnica que semblava impossible: pizzicatos amb la mà esquerra, harmònics, escales vertiginoses. Era tan prim i tan ràpid que es deia que havia fet un pacte amb el diable.",
         "<strong>Franz Liszt</strong> (1811-1886), pianista hongarès, va inventar el <strong>recital</strong>: un concert d&#x27;un sol intèrpret. Col·locava el piano de perfil perquè el públic li veiés la cara. El públic es desmaiava i es barallava per aconseguir un record seu: se&#x27;n va dir la «lisztomania». Més tard va deixar els concerts i es va dedicar a compondre i a ensenyar."
        ]
+      }
+     ]
+    },
+    {
+     "titol": "El concert com a espectacle",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Al segle XIX, el concert es converteix en un espectacle. Els virtuosos viatjaven per tot Europa gràcies al ferrocarril, i la premsa en parlava com de celebritats. Es venien retrats, el públic es desmaiava, i els admiradors de Liszt, segons expliquen, es barallaven per quedar-se les seves burilles de puro o les cordes que trencava al piano. El poeta Heinrich Heine va inventar una paraula per a aquest fenomen: la <strong>Lisztomania</strong>."
+      },
+      {
+       "tipus": "p",
+       "html": "El virtuosisme era també una manera de mostrar el poder de l'individu, un valor molt romàntic: una sola persona, amb el seu instrument, podia dominar una sala plena de gent."
+      }
+     ]
+    },
+    {
+     "titol": "Liszt, més que un virtuós",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Liszt va deixar de fer gires als 36 anys i es va dedicar a compondre, dirigir i ensenyar. Va ser molt generós: va donar suport a molts compositors joves, com Wagner, Grieg o Smetana, i ensenyava sense cobrar. Va inventar el <strong>poema simfònic</strong> i, a la vellesa, va escriure peces molt experimentals, que anuncien la música del segle XX. Al final de la seva vida va prendre els ordes menors i es va fer dir «abbé Liszt»."
+      },
+      {
+       "tipus": "p",
+       "html": "L'<strong>estudi</strong> és un altre gènere típic del virtuós: una peça pensada per treballar una dificultat tècnica, però amb valor artístic. Els <em>Estudis</em> de Chopin i els <em>Estudis d'execució transcendental</em> de Liszt en són els exemples més coneguts."
       }
      ]
     },
@@ -363,6 +489,34 @@
      ]
     },
     {
+     "titol": "Música i paraules",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "El debat entre música pura i música programàtica va dividir el món musical alemany en dos bàndols. D'una banda, el crític <strong>Eduard Hanslick</strong> defensava que la música és bella per les seves formes i no ha de descriure res; Brahms era el seu model. De l'altra, la <strong>Nova Escola Alemanya</strong> de Liszt i Wagner creia que la música havia d'unir-se a la poesia i a les idees."
+      },
+      {
+       "tipus": "p",
+       "html": "Avui sabem que la frontera no és tan clara: moltes obres «pures» tenen un rerefons personal, i moltes obres programàtiques es poden escoltar sense conèixer-ne la història. Quan escolteu un poema simfònic, intentau-ho de les dues maneres: primer sense saber-ne res, i després amb el programa."
+      }
+     ]
+    },
+    {
+     "titol": "Berlioz, el gran orquestrador",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Berlioz no tocava bé cap instrument de tecla, però coneixia l'orquestra com ningú. Va escriure un <strong>Tractat d'instrumentació</strong> (1844) que va influir en generacions de compositors. A la Simfonia fantàstica fa servir instruments poc habituals en una simfonia: un corn anglès i un oboè que dialoguen des de lluny, campanes, quatre timbals per imitar trons, o els violins tocant amb la fusta de l'arc (<em>col legno</em>) per imitar els ossos dels esquelets."
+      },
+      {
+       "tipus": "p",
+       "html": "L'obra té cinc moviments, en lloc de quatre, i la <strong>idea fixa</strong> apareix en tots: és el que dona unitat a la simfonia. Al darrer moviment, el somni d'una nit de bruixes, la melodia de l'estimada es converteix en una dansa grotesca."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -432,6 +586,34 @@
      ]
     },
     {
+     "titol": "El director d'orquestra",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Fins al segle XIX, les orquestres les dirigia el primer violí o el clavecinista des del seu instrument. A mesura que les orquestres creixen i les obres es fan més complexes, es fa necessària una persona que no toqui, que marqui el tempo i que tingui una idea de tota l'obra: el <strong>director</strong>. Mendelssohn, Berlioz i Wagner van ser alguns dels primers grans directors. Al segle XX, directors com Toscanini o Karajan es van convertir en estrelles."
+      }
+     ]
+    },
+    {
+     "titol": "Brahms i el pes de Beethoven",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Brahms deia que se sentia perseguit pel «gegant» que tenia darrere, Beethoven. Quan per fi va estrenar la seva Primera Simfonia (1876), tenia 43 anys, i el director Hans von Bülow la va anomenar la «Desena de Beethoven». Al darrer moviment hi ha una melodia que recorda l'Oda a l'alegria, i Brahms responia, irritat, que «qualsevol ase se n'adona»."
+      },
+      {
+       "tipus": "p",
+       "html": "Brahms va ser molt amic de Robert i Clara Schumann. Robert el va presentar al món musical com el gran compositor del futur. Després de la mort de Robert, Brahms i Clara van mantenir una amistat profunda tota la vida."
+      },
+      {
+       "tipus": "p",
+       "html": "Altres grans simfonistes del Romanticisme són <strong>Txaikovski</strong> (rus, molt melòdic i apassionat), <strong>Bruckner</strong> (austríac, amb simfonies immenses com catedrals) i el mateix <strong>Dvořák</strong>."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -495,6 +677,36 @@
       {
        "tipus": "p",
        "html": "A Rússia, un grup de cinc compositors, el <strong>Grup dels Cinc</strong> (entre ells Mussorgski i Borodin), va voler crear una música russa pròpia."
+      }
+     ]
+    },
+    {
+     "titol": "Què és una música «nacional»?",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Durant segles, la música europea va ser força internacional: un italià podia treballar a Madrid, un alemany a Londres. Al segle XIX, amb els nacionalismes, molts compositors volen que la seva música soni com el seu país. Però què vol dir això? Sovint, és una construcció: s'escullen alguns elements populars (una dansa, una escala, un instrument) i es converteixen en símbols de tota la nació."
+      },
+      {
+       "tipus": "p",
+       "html": "Els compositors nacionalistes no abandonen les formes europees: escriuen simfonies, poemes simfònics i òperes, però hi posen melodies, ritmes i temes propis."
+      }
+     ]
+    },
+    {
+     "titol": "Una volta per Europa",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "llista",
+       "items": [
+        "<strong>Rússia</strong>: Glinka obre el camí; el Grup dels Cinc (Balàkirev, Cui, Mussorgski, Borodin i Rimski-Kórsakov) crea una música russa sense passar pels conservatoris alemanys.",
+        "<strong>Bohèmia</strong> (actual Txèquia): Smetana i Dvořák fan servir danses com la polka i el furiant.",
+        "<strong>Noruega</strong>: Edvard Grieg s'inspira en la música dels pagesos i en els paisatges dels fiords.",
+        "<strong>Finlàndia</strong>: Jean Sibelius escriu <em>Finlandia</em> (1899), que es va convertir en un himne contra el domini rus.",
+        "<strong>Espanya</strong>: Felip Pedrell, de Tortosa, reivindica la música popular i antiga hispànica i és mestre d'Albéniz, Granados i Falla."
+       ]
       }
      ]
     },
@@ -568,6 +780,34 @@
      ]
     },
     {
+     "titol": "Les veus de l'òpera",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Al segle XIX, les veus d'òpera es classifiquen tal com les coneixem avui: <strong>soprano</strong>, <strong>mezzosoprano</strong> i <strong>contralt</strong> per a les dones, i <strong>tenor</strong>, <strong>baríton</strong> i <strong>baix</strong> per als homes. Els castrats desapareixen, i el <strong>tenor</strong> es converteix en l'heroi i l'enamorat. Sovint, la soprano és l'heroïna, el baríton l'antagonista o el pare, i la mezzosoprano la rival."
+      },
+      {
+       "tipus": "p",
+       "html": "Els compositors escrivien pensant en cantants concrets, i les grans veus eren autèntiques estrelles. Una òpera d'èxit es representava a tot Europa i a Amèrica, i les seves melodies es tocaven en versions per a piano, banda o organet de carrer."
+      }
+     ]
+    },
+    {
+     "titol": "Verdi i el teatre",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Verdi va tenir una vida llarga i plena d'obstacles: de jove va perdre la seva dona i els seus dos fills en pocs anys, i va estar a punt d'abandonar la música. L'èxit de <em>Nabucco</em> el va salvar. Va escriure 28 òperes, des de les primeres, plenes d'energia i de cors patriòtics, fins a les darreres, <em>Otello</em> (1887) i <em>Falstaff</em> (1893), sobre obres de Shakespeare, escrites quan ja tenia més de setanta anys."
+      },
+      {
+       "tipus": "p",
+       "html": "Verdi buscava sempre la <strong>veritat dramàtica</strong>: personatges creïbles, situacions intenses i una música que avançàs amb l'acció. Les seves òperes més representades són <em>Rigoletto</em>, <em>Il trovatore</em>, <em>La traviata</em> i <em>Aida</em>, escrita per a l'òpera del Caire."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -632,6 +872,34 @@
       {
        "tipus": "p",
        "html": "La seva obra més ambiciosa és <strong>L&#x27;anell del nibelung</strong>, un cicle de quatre òperes que dura unes quinze hores. Wagner va ser un geni musical, però també una persona amb idees profundament antisemites, un fet que avui no podem oblidar."
+      }
+     ]
+    },
+    {
+     "titol": "Una música que no s'atura",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "A l'òpera tradicional, la música es dividia en números separats: recitatiu, ària, duo, cor... i el públic aplaudia entre un número i l'altre. Wagner hi va renunciar: els seus actes són un flux continu de música, sense interrupcions, on l'orquestra té el paper principal, com un narrador que sap més que els personatges."
+      },
+      {
+       "tipus": "p",
+       "html": "Wagner també va canviar la manera d'anar a l'òpera. Al seu teatre de <strong>Bayreuth</strong> (1876), l'orquestra queda amagada en un fossat cobert, la sala s'enfosqueix durant la representació (una novetat aleshores) i el públic ha d'estar en silenci. Moltes de les normes que avui seguim als concerts vénen d'aquí."
+      }
+     ]
+    },
+    {
+     "titol": "Com funciona un leitmotiv",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Un leitmotiv no és només una etiqueta. Quan un personatge parla d'una cosa i l'orquestra en toca el motiu, ens diu el que el personatge pensa. Si el personatge menteix, l'orquestra pot revelar la veritat. I els motius es transformen: un tema heroic es pot tornar trist o amenaçador quan canvia la situació."
+      },
+      {
+       "tipus": "p",
+       "html": "Wagner va tenir una influència enorme: en l'harmonia, que porta la tonalitat al límit; en la idea de l'obra d'art total; i en la música de cinema, que encara avui fa servir leitmotivs."
       }
      ]
     },
@@ -704,6 +972,30 @@
      ]
     },
     {
+     "titol": "La música a Mallorca al segle XIX",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "A Mallorca, el segle XIX va ser l'època de les <strong>bandes de música</strong>, de les societats filharmòniques i dels teatres. El <strong>Teatre Principal de Palma</strong> programava temporades d'òpera italiana, i els grans èxits de Rossini, Bellini i Verdi arribaven a l'illa pocs anys després de l'estrena. A molts pobles es van fundar bandes, cors i escoles de música, que van ser el primer contacte de molta gent amb la música."
+      },
+      {
+       "tipus": "p",
+       "html": "També hi va haver un interès creixent per la <strong>música popular</strong> mallorquina: cançons de feina, boleros, mateixes, jotes i cançons de Nadal, que estudiosos com el pare Rafel Ginard van recollir més tard a la seva gran obra, el <em>Cançoner popular de Mallorca</em>."
+      }
+     ]
+    },
+    {
+     "titol": "La sarsuela",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "La sarsuela del segle XIX té dues formes: la <strong>sarsuela grossa</strong>, en tres actes, amb arguments històrics o dramàtics, i el <strong>gènere chico</strong>, obres d'un sol acte, d'ambient popular i humorístic, com <em>La verbena de la Paloma</em> (1894) de Tomás Bretón. Era el teatre musical de la gent: les seves melodies es cantaven pels carrers, com avui les cançons de moda."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -760,6 +1052,29 @@
     }
    ],
    "seccions": [
+    {
+     "titol": "Preguntes per repassar",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Comprovau que sabeu respondre:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "Quines idees i quins temes caracteritzen el Romanticisme?",
+        "Què és un lied? Quina diferència hi ha entre un lied estròfic i un de composició contínua?",
+        "Què és una peça de caràcter? Posau-ne exemples.",
+        "Què és un virtuós? Per què Paganini i Liszt eren tan famosos?",
+        "Quina diferència hi ha entre música pura i música programàtica? Què és la idea fixa?",
+        "Quins instruments s'afegeixen a l'orquestra romàntica?",
+        "Quins recursos fan servir els compositors nacionalistes?",
+        "Què és un leitmotiv i què vol dir obra d'art total?"
+       ]
+      }
+     ]
+    },
     {
      "titol": "Repàs del trimestre",
      "escoltem": true,
@@ -842,6 +1157,44 @@
      ]
     },
     {
+     "titol": "Viena 1900",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Al voltant de 1900, Viena era una de les ciutats més creatives d'Europa. Hi convivien el psicoanalista Sigmund Freud, el pintor Gustav Klimt, l'arquitecte Adolf Loos i compositors com Mahler i el jove Schoenberg. El moviment de la <strong>Secessió</strong> volia trencar amb l'art oficial i acadèmic. Era també una ciutat amb grans tensions: un imperi multinacional a punt d'esclatar i un antisemitisme creixent."
+      },
+      {
+       "tipus": "p",
+       "html": "Aquest ambient de final d'època es nota a la música: obres gegantines, emocions extremes, nostàlgia d'un món que s'acaba i, alhora, una recerca de llenguatges nous."
+      }
+     ]
+    },
+    {
+     "titol": "Mahler, el compositor de l'estiu",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Com que durant la temporada dirigia l'Òpera de Viena, Mahler només podia compondre a l'estiu, en petites cabanes que es feia construir al costat dels llacs dels Alps, on treballava en silenci absolut. Va escriure nou simfonies acabades (i una desena inacabada) i diversos cicles de cançons amb orquestra, com <em>Kindertotenlieder</em> («Cançons dels infants morts»)."
+      },
+      {
+       "tipus": "p",
+       "html": "Les seves simfonies barregen el sublim i el vulgar: un coral solemne pot ser seguit per una marxa militar o una cançó de taverna. Mahler deia: «Un dia arribarà el meu temps». Va tenir raó: després d'anys d'oblit, a partir dels anys 1960 les seves simfonies es van convertir en part essencial del repertori."
+      }
+     ]
+    },
+    {
+     "titol": "Strauss i el poema simfònic",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Richard Strauss va portar el poema simfònic al màxim: <em>Don Juan</em>, <em>Till Eulenspiegel</em> (les entremaliadures d'un pillet medieval), <em>Així parlà Zaratustra</em> (inspirat en el filòsof Nietzsche)... Després va triomfar amb òperes com <em>Salome</em> (1905), un escàndol per la seva violència i les seves dissonàncies, i <em>El cavaller de la rosa</em> (1911), una comèdia nostàlgica plena de valsos."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -911,6 +1264,43 @@
       {
        "tipus": "p",
        "html": "<strong>Maurice Ravel</strong> (1875-1937) va ser un gran mestre de l&#x27;orquestració. La seva mare era basca i molts ritmes espanyols apareixen a la seva música."
+      }
+     ]
+    },
+    {
+     "titol": "Debussy contra les regles",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Debussy va estudiar al Conservatori de París, on els professors li retreien que no seguia les regles de l'harmonia. Quan li demanaven quines regles feia servir, contestava: «El meu plaer». Per a ell, un acord no havia de «resoldre» per força: podia valer pel seu color, com una taca en un quadre."
+      },
+      {
+       "tipus": "p",
+       "html": "A l'Exposició Universal de París de 1889, Debussy va escoltar un <strong>gamelan</strong> de l'illa de Java, una orquestra de gongs i metal·lòfons. Aquella música sense pressa, feta de capes que ressonen, el va fascinar i va influir profundament en la seva manera de pensar el temps i el timbre."
+      }
+     ]
+    },
+    {
+     "titol": "Escoltar l'Impressionisme",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Quan escoltau música impressionista, no busqueu una melodia per cantar ni un tema que es desenvolupa. Fixau-vos més aviat en:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "El <strong>color</strong> dels instruments: flautes, arpes, cordes amb sordina, metalls suaus.",
+        "Les <strong>harmonies</strong> que es mouen en bloc, com ombres o reflexos.",
+        "La <strong>dinàmica</strong>, sovint molt suau, amb grans crescendos que arriben com onades.",
+        "La sensació de <strong>temps suspès</strong>, sense una pulsació clara."
+       ]
+      },
+      {
+       "tipus": "p",
+       "html": "Ravel compartia amb Debussy el gust pel color, però era més clàssic en les formes i molt precís: Stravinsky el va anomenar «el rellotger suís». La seva orquestració dels <em>Quadres d'una exposició</em> de Mussorgski és un model per a tots els orquestradors."
       }
      ]
     },
@@ -994,6 +1384,30 @@
      ]
     },
     {
+     "titol": "Per què es va escandalitzar el públic?",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "El públic de l'estrena era el públic elegant de París, acostumat al ballet clàssic: ballarines de puntetes, moviments elegants i històries de fades. A <em>La consagració</em>, els ballarins anaven vestits amb robes pageses, amb els peus cap endins, fent salts pesants i moviments angulosos. La música, a més, era violenta i molt forta. Part del públic va començar a riure i a xiular, d'altres el defensaven, i el renou era tan gran que els ballarins no sentien l'orquestra: Nijinski els cridava els comptes des dels bastidors."
+      },
+      {
+       "tipus": "p",
+       "html": "Un any després, el 1914, la mateixa obra interpretada en concert, sense ballet, va ser un triomf i Stravinsky va sortir a l'espatlla dels seus admiradors. En pocs anys, el que havia escandalitzat es va convertir en un model."
+      }
+     ]
+    },
+    {
+     "titol": "Stravinsky, l'home de mil estils",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Stravinsky va viure gairebé noranta anys i va canviar d'estil diverses vegades: després de l'etapa russa dels tres grans ballets, va passar al <strong>Neoclassicisme</strong> (que veurem a la sessió 17) i, a la vellesa, fins i tot va adoptar el <strong>dodecafonisme</strong>. Va viure a Suïssa, a França i als Estats Units. És un dels compositors més influents del segle XX, sobretot en la manera de tractar el ritme."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1067,6 +1481,43 @@
      ]
     },
     {
+     "titol": "Què vol dir atonal?",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "En la música tonal, una nota (la tònica) actua com un centre de gravetat: totes les altres hi tendeixen, i la música és un joc de tensions que es resolen quan hi tornam. En la música <strong>atonal</strong>, aquest centre desapareix. Les dissonàncies no necessiten resoldre's: Schoenberg en deia l'«emancipació de la dissonància»."
+      },
+      {
+       "tipus": "p",
+       "html": "Per a l'oient, això vol dir que no hi ha una sensació de «casa». La música pot sonar estranya o inquietant, però també molt expressiva: era el llenguatge ideal per a l'Expressionisme, que volia mostrar l'angoixa i els conflictes interiors."
+      }
+     ]
+    },
+    {
+     "titol": "Com funciona una sèrie dodecafònica",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "El compositor ordena les dotze notes cromàtiques en una sèrie i després la pot fer servir de quatre maneres:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "<strong>Original</strong>: la sèrie tal qual.",
+        "<strong>Inversió</strong>: els intervals capgirats (si pujava, baixa).",
+        "<strong>Retrogradació</strong>: la sèrie del final al principi.",
+        "<strong>Retrogradació de la inversió</strong>: les dues coses alhora."
+       ]
+      },
+      {
+       "tipus": "p",
+       "html": "Cada una d'aquestes formes es pot transportar a qualsevol nota. Recordau la fuga de Bach, amb el subjecte invertit o augmentat? Schoenberg es veia a si mateix com un hereu d'aquesta tradició alemanya. Webern va portar el mètode a l'extrem, amb obres brevíssimes i plenes de silencis, i després de 1945 va ser el gran model dels joves compositors."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1130,6 +1581,34 @@
      ]
     },
     {
+     "titol": "El fonògraf i l'etnomusicologia",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "A principis del segle XX, el <strong>fonògraf</strong>, que gravava el so en cilindres de cera, va permetre per primera vegada conservar la música tal com sonava, i no només transcriure-la. Bartók i el seu company <strong>Zoltán Kodály</strong> van viatjar pels pobles més aïllats d'Europa de l'Est per gravar cançons de gent gran. Bartók va arribar a recollir milers de melodies d'Hongria, Romania, Eslovàquia i fins i tot del nord d'Àfrica i de Turquia."
+      },
+      {
+       "tipus": "p",
+       "html": "Van descobrir que la música pagesa autèntica era molt diferent de la «música gitana» de les ciutats que Liszt havia fet servir: escales pentatòniques i modals, ritmes irregulars, compassos com 7/8. Això els va proporcionar un llenguatge nou, ni tonal tradicional ni atonal."
+      }
+     ]
+    },
+    {
+     "titol": "Falla i Mallorca",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Manuel de Falla va passar diverses temporades a Mallorca als anys trenta. S'hi va interessar per la música antiga de la catedral i va escriure una obra per a cor, la <em>Balada de Mallorca</em> (1933), sobre un poema de Jacint Verdaguer, a partir de la Balada n. 2 de Chopin: un homenatge a l'hivern que el compositor polonès havia passat a l'illa."
+      },
+      {
+       "tipus": "p",
+       "html": "Les obres més conegudes de Falla són el ballet <em>L'amor bruixot</em>, <em>El barret de tres puntes</em>, les <em>Nits als jardins d'Espanya</em> per a piano i orquestra i <em>El retaule de mestre Pere</em>, una òpera per a titelles basada en un episodi del Quixot."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1185,6 +1664,30 @@
       {
        "tipus": "p",
        "html": "A França, un grup de joves compositors, <strong>Els Sis</strong> (entre ells Francis Poulenc i Darius Milhaud), defensen una música senzilla i propera al music-hall i al circ."
+      }
+     ]
+    },
+    {
+     "titol": "Per què tornar enrere?",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "El Neoclassicisme no és una simple còpia del passat. Els compositors agafen formes, gèneres i gestos dels segles XVII i XVIII i els passen per un filtre modern: dissonàncies, ritmes irregulars, ironia. És com quan un pintor modern pinta un retrat clàssic amb colors i perspectives estranyes."
+      },
+      {
+       "tipus": "p",
+       "html": "Després de la Primera Guerra Mundial també hi havia raons pràctiques: les orquestres gegantines del Romanticisme eren cares, i molts compositors van preferir escriure per a grups petits. A més, la música havia de ser més «objectiva»: menys confessions personals i més joc de formes."
+      }
+     ]
+    },
+    {
+     "titol": "Prokófiev i la Unió Soviètica",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Serguei Prokófiev (1891-1953) va marxar de Rússia després de la Revolució i va viure a Amèrica i a París, però el 1936 va tornar a la Unió Soviètica. Allà va escriure obres per a infants, com <em>Pere i el llop</em>, música de cinema per al director Serguei Eisenstein i el ballet <em>Romeu i Julieta</em>. Va morir el mateix dia que Stalin, el 5 de març de 1953, i la seva mort amb prou feines es va notar als diaris."
       }
      ]
     },
@@ -1256,6 +1759,38 @@
       {
        "tipus": "p",
        "html": "<strong>Louis Armstrong</strong> (1901-1971), trompetista i cantant de Nova Orleans, va ser un dels primers grans solistes del jazz. <strong>George Gershwin</strong> (1898-1937) va portar el jazz a la sala de concerts."
+      }
+     ]
+    },
+    {
+     "titol": "El blues, la base de tot",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "La forma de <strong>blues de dotze compassos</strong> té una estructura molt clara: tres frases de quatre compassos, amb uns acords fixos (I – IV – I – V – I, simplificant). La lletra sovint segueix el patró AAB: es repeteix una frase i la tercera la contesta. Aquesta estructura tan senzilla ha servit de base al jazz, al rock and roll i a gran part de la música popular del segle XX."
+      },
+      {
+       "tipus": "p",
+       "html": "Les <strong>blue notes</strong> són notes de l'escala (sobretot la tercera, la cinquena i la setena) cantades o tocades una mica més baixes, entre el major i el menor. Venen de la manera de cantar afroamericana i donen al blues el seu caràcter melancòlic."
+      }
+     ]
+    },
+    {
+     "titol": "Del jazz de Nova Orleans al bebop",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "llista",
+       "items": [
+        "<strong>Nova Orleans</strong> (anys 1910-1920): petits grups (trompeta, clarinet, trombó, banjo, tuba, bateria) que improvisen alhora.",
+        "<strong>Swing</strong> (anys 1930-1940): les grans orquestres (big bands) de Duke Ellington o Count Basie, música per ballar.",
+        "<strong>Bebop</strong> (anys 1940): Charlie Parker i Dizzy Gillespie, petits grups, tempos molt ràpids i harmonies complexes. El jazz passa de ser música de ball a ser música per escoltar."
+       ]
+      },
+      {
+       "tipus": "p",
+       "html": "Gershwin va combinar aquest llenguatge amb la tradició de concert. A més de la <em>Rhapsody in Blue</em>, va escriure l'òpera <em>Porgy and Bess</em> (1935), amb cançons com «Summertime»."
       }
      ]
     },
@@ -1333,6 +1868,34 @@
      ]
     },
     {
+     "titol": "L'«art degenerat»",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "El 1938, els nazis van organitzar a Düsseldorf una exposició sobre la «música degenerada» (<em>Entartete Musik</em>) per ridiculitzar la música dels compositors jueus, el jazz i la música atonal. Músics com Schoenberg, Kurt Weill o Paul Hindemith van haver de fugir, i altres, com Viktor Ullmann o Erwin Schulhoff, van morir als camps de concentració."
+      },
+      {
+       "tipus": "p",
+       "html": "Al gueto de <strong>Terezín</strong>, els presoners van organitzar concerts i fins i tot òperes, com la infantil <em>Brundibár</em> de Hans Krása, cantada per infants del gueto. La música era una forma de resistència i de dignitat enmig de l'horror."
+      }
+     ]
+    },
+    {
+     "titol": "Xostakóvitx, entre la por i la música",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "El 1936, Stalin va assistir a una representació de l'òpera de Xostakóvitx <em>Lady Macbeth de Mtsensk</em> i se'n va anar abans del final. Pocs dies després, el diari oficial <em>Pravda</em> va publicar un article titulat «Caos en lloc de música». Era una amenaça molt seriosa: en aquells anys, molts artistes i intel·lectuals van ser detinguts o executats. Xostakóvitx, segons es diu, dormia amb una maleta preparada al costat de la porta."
+      },
+      {
+       "tipus": "p",
+       "html": "La seva Simfonia n. 5 (1937) va ser presentada com la resposta d'un artista que acceptava les crítiques. El públic la va ovacionar durant més de mitja hora. Però què hi sentia realment? Encara avui es discuteix si el final és una celebració sincera o una ironia amagada."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1389,6 +1952,29 @@
     }
    ],
    "seccions": [
+    {
+     "titol": "Preguntes per repassar",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Comprovau que sabeu respondre:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "Per què es diu que amb Mahler i Strauss el Romanticisme arriba al límit?",
+        "Quines característiques té la música impressionista?",
+        "Què té de nou el ritme de La consagració de la primavera?",
+        "Què és l'atonalitat? I el dodecafonisme? Què és el Sprechgesang?",
+        "Com van utilitzar Bartók i Falla la música popular?",
+        "Què és el Neoclassicisme i per què apareix després de la Primera Guerra Mundial?",
+        "Quins són els orígens del jazz i quines són les seves característiques?",
+        "Com van afectar les dictadures i la guerra la vida dels músics?"
+       ]
+      }
+     ]
+    },
     {
      "titol": "Repàs del trimestre",
      "escoltem": true,
@@ -1468,6 +2054,34 @@
      ]
     },
     {
+     "titol": "Escoltar el so en si mateix",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Pierre Schaeffer va proposar una manera nova d'escoltar: l'<strong>escolta reduïda</strong>. Quan sentim el so d'un tren, normalment pensam «és un tren». Schaeffer ens demana que oblidem d'on ve el so i ens fixem en com és: agut o greu, curt o llarg, rugós o llis, com comença i com s'apaga. Així qualsevol so pot convertir-se en material musical, igual que una nota de violí."
+      },
+      {
+       "tipus": "p",
+       "html": "Per treballar, al principi feia servir discs de vinil que gravava i tallava; més endavant, la <strong>cinta magnètica</strong>, que es podia tallar amb tisores i enganxar en un altre ordre, tocar al revés o a una altra velocitat. És l'avantpassat de l'edició de so que avui feim amb qualsevol ordinador."
+      }
+     ]
+    },
+    {
+     "titol": "Dels laboratoris a la música de cada dia",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Els primers estudis de música electrònica eren laboratoris de les ràdios públiques, plens d'aparells enormes i cars. Als anys seixanta, enginyers com <strong>Robert Moog</strong> van crear els primers <strong>sintetitzadors</strong> comercials, que aviat van passar a grups de rock i pop. Als anys vuitanta, el protocol <strong>MIDI</strong> va permetre connectar instruments i ordinadors."
+      },
+      {
+       "tipus": "p",
+       "html": "Moltes de les músiques que escoltau cada dia (el pop, el hip-hop, la música de ball) fan servir tècniques que van néixer en aquells experiments: el <strong>sampler</strong> no és res més que la música concreta de Schaeffer amb tecnologia digital. També hi ha pioneres com <strong>Delia Derbyshire</strong>, que el 1963 va crear a la BBC la sintonia electrònica de la sèrie <em>Doctor Who</em>."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1537,6 +2151,34 @@
      ]
     },
     {
+     "titol": "L'atzar: deixar que les coses passin",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Cage va estudiar filosofia zen i el <em>I Ching</em>, un antic llibre xinès que es consulta tirant monedes. Va començar a fer servir aquest mètode per prendre decisions musicals: quina nota, quanta durada, quina intensitat. El seu objectiu era treure el seu propi gust i el seu ego de la música, deixar que els sons fossin ells mateixos."
+      },
+      {
+       "tipus": "p",
+       "html": "Altres compositors van fer servir l'<strong>aleatorietat</strong> d'una manera més controlada: el compositor escriu uns fragments i l'intèrpret decideix l'ordre, o el tempo, o quan entrar. Cada interpretació és diferent. Són les anomenades <strong>obres obertes</strong>."
+      }
+     ]
+    },
+    {
+     "titol": "Les grafies noves",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Com s'escriu una música feta de núvols de so, de sorolls o d'atzar? La notació tradicional no basta. Molts compositors de la segona meitat del segle XX van inventar <strong>partitures gràfiques</strong>: dibuixos, línies, taques de colors o instruccions escrites que l'intèrpret ha d'interpretar. Algunes, com les de Cage o Cornelius Cardew, són autèntiques obres d'art visual."
+      },
+      {
+       "tipus": "p",
+       "html": "Penderecki, a <em>Tren per a les víctimes d'Hiroshima</em> (1960), escriu per a 52 instruments de corda amb símbols nous: la nota més aguda possible, bandes de notes molt properes (<strong>clústers</strong>), cops a la caixa de l'instrument... El resultat és un crit col·lectiu terrible."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1592,6 +2234,43 @@
       {
        "tipus": "p",
        "html": "A Europa, l&#x27;estonià <strong>Arvo Pärt</strong> (1935) crea un estil propi, molt espiritual, anomenat <strong>tintinnabuli</strong> (de «campaneta»): una veu fa una melodia senzilla i l&#x27;altra toca les notes d&#x27;un acord, com campanes."
+      }
+     ]
+    },
+    {
+     "titol": "Com funciona el minimalisme",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "La música minimalista treballa amb poc material però amb molta atenció. Els seus recursos principals són:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "<strong>Repetició</strong> de petits patrons (ostinatos) durant molta estona.",
+        "<strong>Canvi gradual</strong>: un patró s'allarga, s'escurça o es desplaça a poc a poc, i l'oient descobreix detalls nous.",
+        "<strong>Desfasament</strong> (phasing): dues persones toquen el mateix patró, una una mica més ràpid que l'altra, i van apareixent combinacions noves.",
+        "<strong>Harmonies estàtiques</strong>: un mateix acord pot durar minuts sencers."
+       ]
+      },
+      {
+       "tipus": "p",
+       "html": "Escoltar música minimalista demana un canvi d'actitud: no esperar que passi alguna cosa, sinó deixar-se portar i notar els petits canvis. És una mica com mirar com es mou l'aigua d'un riu."
+      }
+     ]
+    },
+    {
+     "titol": "Influències i descendents",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Steve Reich va estudiar percussió africana a Ghana i gamelan de Bali, i Philip Glass va treballar amb el músic indi Ravi Shankar. El minimalisme recull aquestes tradicions on la repetició és fonamental. Al seu torn, ha influït moltíssim la música de cinema (Glass ha compost bandes sonores com <em>Les hores</em>), la música electrònica i el pop."
+      },
+      {
+       "tipus": "p",
+       "html": "Philip Glass també va portar el minimalisme a l'òpera, amb <em>Einstein on the Beach</em> (1976), una obra de gairebé cinc hores sense un argument convencional."
       }
      ]
     },
@@ -1673,6 +2352,34 @@
      ]
     },
     {
+     "titol": "Com treballa un compositor de cinema",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "El compositor de cinema treballa sobre les imatges ja muntades. Primer, amb el director, decideix on hi ha d'haver música i quina funció ha de tenir en cada escena (la <strong>spotting session</strong>). Després ha de compondre fragments que durin exactament el que dura l'escena, sincronitzats amb els moviments i els canvis de pla."
+      },
+      {
+       "tipus": "p",
+       "html": "La música de cinema pot fer moltes coses: crear un ambient, anticipar un perill, dir-nos què sent un personatge, unir escenes diferents o fer-nos recordar un moment anterior. Distingim entre música <strong>diegètica</strong>, la que sona dins la història i senten els personatges (una ràdio, un músic al carrer), i <strong>no diegètica</strong>, la que només sent l'espectador."
+      }
+     ]
+    },
+    {
+     "titol": "La música de videojoc",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Les primeres músiques de videojoc, als anys vuitanta, es feien amb xips que només podien produir uns quants sons electrònics alhora: d'aquí ve el so «8 bits». Els compositors havien de ser molt enginyosos per crear melodies memorables amb tan pocs recursos."
+      },
+      {
+       "tipus": "p",
+       "html": "Avui, la música de videojoc és <strong>adaptativa</strong>: canvia en temps real segons el que fa el jugador. Si entram en un combat, s'hi afegeixen capes de percussió; si exploram, la música es fa més tranquil·la. Moltes bandes sonores de videojocs s'interpreten en concerts amb orquestra simfònica, i són per a moltes persones joves la porta d'entrada a la música orquestral."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1736,6 +2443,34 @@
      ]
     },
     {
+     "titol": "Com es compon avui",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Un compositor o una compositora d'avui no té un sol camí. Pot escriure per a orquestra simfònica, per a un grup de cambra, per a electrònica en directe, per a una instal·lació en un museu, per a un videojoc o per a un espectacle de dansa. Moltes obres combinen instruments acústics i electrònica, i els ordinadors s'han convertit en una eina habitual per compondre, escriure partitures i crear sons."
+      },
+      {
+       "tipus": "p",
+       "html": "També han canviat les maneres d'arribar al públic: festivals especialitzats, plataformes digitals, encàrrecs de grans orquestres i de petits grups independents. La música contemporània conviu amb tota la música del passat, que gràcies a la gravació avui tenim sempre a l'abast."
+      }
+     ]
+    },
+    {
+     "titol": "Les dones compositores, per fi visibles",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Si al llarg d'aquests tres cursos hem hagut de buscar les dones compositores com qui busca agulles en un paller, avui la situació és molt diferent. Compositores com la finlandesa <strong>Kaija Saariaho</strong> (1952-2023), l'escocesa <strong>Judith Weir</strong> o la islandesa <strong>Anna Thorvaldsdottir</strong> estrenen amb les grans orquestres i als grans teatres d'òpera."
+      },
+      {
+       "tipus": "p",
+       "html": "Encara queda camí per recórrer: als programes de concerts, la majoria de les obres continuen sent d'homes, sobretot perquè el repertori del passat ho és. Per això és important recuperar les compositores que la història havia oblidat i donar espai a les d'avui."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1792,6 +2527,36 @@
     }
    ],
    "seccions": [
+    {
+     "titol": "Les grans idees del viatge",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Si mirau enrere, veureu que algunes idees han tornat una vegada i una altra al llarg de 2.500 anys:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "<strong>La relació entre música i paraula</strong>: dels grecs a la Camerata, de l'ària al lied, de Wagner al musical.",
+        "<strong>La repetició</strong>: el baix ostinato, la passacaglia, el blues, el minimalisme.",
+        "<strong>L'equilibri entre ordre i llibertat</strong>: la fuga i la improvisació, el dodecafonisme i l'atzar.",
+        "<strong>El diàleg entre la música culta i la popular</strong>: del villancico al nacionalisme, de Bartók al jazz.",
+        "<strong>La tecnologia</strong>: de la notació medieval a la impremta, del piano al fonògraf, de la cinta magnètica a l'ordinador."
+       ]
+      }
+     ]
+    },
+    {
+     "titol": "I ara què?",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Aquesta assignatura s'acaba, però l'escolta no. Ara teniu eines per escoltar qualsevol música, de qualsevol època, i fer-vos-hi preguntes: qui la va fer, per a qui, per què sona així, què la fa diferent del que hi havia abans. Continuau descobrint música, anau a concerts, i sobretot, quan toqueu el vostre instrument, recordau que formau part d'aquesta llarga història."
+      }
+     ]
+    },
     {
      "titol": "Repàs del trimestre",
      "escoltem": true,

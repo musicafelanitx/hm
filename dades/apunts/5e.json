@@ -55,6 +55,34 @@
      ]
     },
     {
+     "titol": "Per què el 1600?",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Els historiadors fan començar el Barroc cap al 1600 perquè en aquells anys passen dues coses decisives a Itàlia: neix l'<strong>òpera</strong> i s'imposa el <strong>baix continu</strong>. I el fan acabar el 1750, l'any de la mort de Bach. Són dates simbòliques: els canvis van ser graduals i, durant anys, l'estil antic i el nou van conviure."
+      },
+      {
+       "tipus": "p",
+       "html": "Els mateixos músics d'aleshores eren conscients del canvi. Monteverdi parlava de dues maneres de compondre: la <strong>prima pratica</strong>, el contrapunt del Renaixement, on la música mana sobre el text, i la <strong>seconda pratica</strong>, on la música s'ha de posar al servei de les paraules i de les emocions, encara que això obligui a trencar les regles de la dissonància."
+      },
+      {
+       "tipus": "p",
+       "html": "Una altra novetat: per primera vegada, la música instrumental i la vocal tenen la mateixa importància. Al llarg del curs veurem que els instruments aprenen a «parlar» i a emocionar sense paraules."
+      }
+     ]
+    },
+    {
+     "titol": "Com estudiarem aquest curs",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Cada sessió combina tres coses: el <strong>context</strong> (on i per a qui es feia la música), els <strong>conceptes</strong> (formes, gèneres, tècniques) i, sobretot, l'<strong>audició</strong>. L'objectiu no és memoritzar dates, sinó aprendre a escoltar: reconèixer un baix continu, seguir una fuga o distingir un recitatiu d'una ària."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -135,6 +163,34 @@
      ]
     },
     {
+     "titol": "Com es llegeix un baix xifrat",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Imaginau una partitura on només hi ha la línia del baix i, damunt de les notes, uns petits nombres. Si no hi ha cap nombre, s'ha de tocar l'acord normal (la tercera i la quinta sobre el baix). Un <strong>6</strong> vol dir que l'acord està en primera inversió; un <strong>7</strong> indica que s'hi ha d'afegir la sèptima; un <strong>♯</strong> o un <strong>♭</strong> alteren la tercera. Amb aquestes pistes, el clavecinista construïa l'harmonia en temps real."
+      },
+      {
+       "tipus": "p",
+       "html": "Això vol dir que dues interpretacions d'una mateixa obra barroca mai no sonaven igual. Un bon continuista havia de saber harmonia, contrapunt i, sobretot, escoltar el cantant: si la música era trista, feia acords suaus; si era agitada, acords plens i ritmes més marcats. Era un ofici a mig camí entre la composició i la improvisació, com el d'un pianista de jazz que llegeix un xifrat americà."
+      }
+     ]
+    },
+    {
+     "titol": "Per què és tan important?",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "El baix continu canvia la manera de pensar la música. Al Renaixement totes les veus eren iguals; ara la música té dos pols: una <strong>melodia</strong> a dalt i un <strong>baix</strong> a sota, amb l'harmonia al mig. Aquesta polarització és l'origen de la manera com encara avui pensam la música tonal: melodia, baix i acords."
+      },
+      {
+       "tipus": "p",
+       "html": "Tan essencial era, que durant segle i mig gairebé tota la música, des d'una òpera fins a una sonata per a flauta, duia continu. Per això alguns historiadors anomenen el Barroc «l'època del baix continu»."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -203,6 +259,30 @@
       {
        "tipus": "p",
        "html": "La música barroca s&#x27;entén com un discurs: vol convèncer i commoure, com un orador."
+      }
+     ]
+    },
+    {
+     "titol": "La música com a retòrica",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "A les escoles del segle XVII, els al·lots estudiaven <strong>retòrica</strong>: l'art de fer un discurs que convenci. Els compositors van aplicar aquest model a la música. Una peça, com un bon discurs, havia de tenir una idea principal, desenvolupar-la i commoure l'oient. Teòrics alemanys com Johann Mattheson van fer llistes de <strong>figures musicals</strong>, igual que els retòrics feien llistes de figures literàries."
+      },
+      {
+       "tipus": "p",
+       "html": "Alguns exemples: la <strong>catabasi</strong>, una melodia que baixa, per parlar de la mort, de l'infern o de la humilitat; l'<strong>anabasi</strong>, una melodia que puja, per a la resurrecció o el cel; el <strong>passus duriusculus</strong>, un baix cromàtic per al dolor; o la <strong>hypotyposis</strong>, quan la música pinta literalment una paraula, com notes ràpides per a «córrer» o una nota molt llarga per a «eternitat»."
+      }
+     ]
+    },
+    {
+     "titol": "Un sol afecte per peça",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Una diferència important amb la música posterior: una ària o un moviment barroc sol mantenir <strong>el mateix afecte</strong> de principi a fi. Si comença trist, acaba trist. El contrast es produeix <strong>entre</strong> peces, no dins de cada una. Haurem d'esperar el Classicisme per trobar moviments que canvien d'emoció pel camí. Quan escolteu música barroca, demanau-vos: quin és l'afecte d'aquesta peça i amb quins recursos l'aconsegueix el compositor?"
       }
      ]
     },
@@ -286,6 +366,34 @@
      ]
     },
     {
+     "titol": "La Camerata i les primeres òperes",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Recordau que a Florència, cap al 1580, un grup d'intel·lectuals i músics, la <strong>Camerata Florentina</strong>, volia recuperar la manera com, segons ells, els grecs cantaven les tragèdies. D'aquí van sortir les primeres òperes, com l'<em>Euridice</em> de Jacopo Peri (1600). Eren obres d'erudits, per a les festes de les corts, amb molt de recitatiu i poca melodia."
+      },
+      {
+       "tipus": "p",
+       "html": "L'<em>Orfeo</em> de Monteverdi (1607) fa un pas endavant: hi afegeix cors, danses, una orquestra rica i variada i moments de cant molt elaborats. Per primera vegada, l'òpera no és només un experiment: és un gran espectacle musical."
+      }
+     ]
+    },
+    {
+     "titol": "Venècia, ciutat de teatres",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Per què a Venècia? Era una república rica i comercial, sense una cort reial, i durant el Carnaval s'omplia de visitants que volien diversió. Les famílies nobles van construir teatres per fer negoci, i el públic pagava entrada o llogava una llotja per a tota la temporada."
+      },
+      {
+       "tipus": "p",
+       "html": "Això canvia les òperes: els temes es fan més variats (història romana, aventures, comèdia barrejada amb tragèdia), es redueix l'orquestra per estalviar doblers i guanyen importància els <strong>cantants</strong>, que són els qui atreuen el públic. Les àries es fan més melodioses i més nombroses. Neix l'òpera com a espectacle comercial, i amb ella, el star system."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -351,6 +459,34 @@
       {
        "tipus": "p",
        "html": "Els grans protagonistes de l&#x27;òpera seria eren els <strong>castrats</strong>, cantants que havien estat operats de petits perquè no els canviàs la veu. Tenien la veu aguda d&#x27;un infant i la força pulmonar d&#x27;un adult. Avui ens sembla una pràctica cruel, i ho era: molts infants eren operats per famílies pobres que somiaven amb l&#x27;èxit dels seus fills, però molt pocs el trobaven. Els que triomfaven eren les grans estrelles de l&#x27;època, com <strong>Farinelli</strong> (Carlo Broschi, 1705-1782), que va passar molts anys a la cort d&#x27;Espanya, on cantava cada nit per al rei Felip V. Avui aquests papers els canten contratenors o mezzosopranos."
+      }
+     ]
+    },
+    {
+     "titol": "Com funcionava una òpera seria",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Una òpera seria típica té tres actes i una estructura molt fixa: un <strong>recitatiu</strong> fa avançar l'acció, i després un personatge canta una <strong>ària</strong> on expressa el que sent i, normalment, surt de l'escena. Així, una vegada i una altra. Els grans llibretistes, com <strong>Pietro Metastasio</strong>, escrivien textos que es van posar en música desenes de vegades per compositors diferents."
+      },
+      {
+       "tipus": "p",
+       "html": "Hi havia dos tipus de recitatiu: el <strong>recitatiu sec</strong>, acompanyat només pel continu, ràpid i proper a la parla, per als diàlegs; i el <strong>recitatiu acompanyat</strong>, amb tota l'orquestra, per als moments més dramàtics."
+      }
+     ]
+    },
+    {
+     "titol": "Una jerarquia estricta",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Els cantants tenien un rang: el <strong>primo uomo</strong> (normalment un castrat) i la <strong>prima donna</strong> cantaven les millors àries, i els contractes especificaven quantes en tenia cada un. Les àries es classificaven per tipus: àries de ràbia, de lament, de bravura (virtuoses), de comparació (com «Son qual nave», on el personatge es compara amb un vaixell)..."
+      },
+      {
+       "tipus": "p",
+       "html": "L'òpera era també un acte social: a les llotges la gent menjava, jugava a cartes i xerrava durant els recitatius, i només callava per escoltar les àries de les estrelles. Aquests excessos provocaran, a mitjan segle XVIII, la reforma de Gluck que veurem al tercer trimestre."
       }
      ]
     },
@@ -433,6 +569,34 @@
       {
        "tipus": "p",
        "html": "A Anglaterra, on el teatre parlat tenia molta força, l&#x27;òpera va arribar més tard. <strong>Henry Purcell</strong> (1659-1695) va ser el gran compositor anglès del Barroc. La seva única òpera totalment cantada és <strong>Dido and Aeneas</strong> (c. 1689), una obra breu que, segons es creu, es va representar en una escola de noies."
+      }
+     ]
+    },
+    {
+     "titol": "Dues maneres d'entendre l'òpera",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Al segle XVII i XVIII hi havia una gran rivalitat entre el gust italià i el francès. Els italians posaven el <strong>cant</strong> al centre: melodia, virtuosisme i lluïment de la veu. Els francesos preferien la <strong>claredat del text</strong>, la dansa i l'espectacle visual, amb grans maquinàries que feien volar déus i aparèixer monstres."
+      },
+      {
+       "tipus": "p",
+       "html": "A França, la dansa era imprescindible: la noblesa aprenia a ballar des de petita i el ballet era una manera de demostrar elegància i disciplina. Per això les òperes franceses tenen tantes danses (minuets, gavotes, chaconnes), que després passaran a les suites instrumentals de tot Europa."
+      }
+     ]
+    },
+    {
+     "titol": "Purcell i la música anglesa",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Anglaterra va viure un segle XVII complicat: una guerra civil, l'execució del rei Carles I i un govern puritan que va tancar els teatres. Quan la monarquia va tornar (1660), la música de cort i de teatre va reviure, molt influïda per França."
+      },
+      {
+       "tipus": "p",
+       "html": "Purcell va morir molt jove, amb 36 anys, però va deixar música per a l'església, per a la cort i per a desenes d'obres de teatre. A més de <em>Dido and Aeneas</em>, va escriure <strong>semi-òperes</strong>, com <em>King Arthur</em> o <em>The Fairy Queen</em>, on els actors parlen i la música apareix en grans escenes de màscares i encanteris. Molts el consideren el millor compositor anglès fins al segle XX."
       }
      ]
     },
@@ -521,6 +685,34 @@
      ]
     },
     {
+     "titol": "Per què neix l'oratori",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "A la Roma de la Contrareforma, sant Felip Neri reunia fidels en sales de pregària (els <em>oratoris</em>) per llegir la Bíblia, predicar i cantar. Per fer més atractives aquestes trobades, s'hi van introduir diàlegs cantats sobre històries sagrades. A poc a poc, aquests diàlegs es van convertir en obres llargues: els oratoris."
+      },
+      {
+       "tipus": "p",
+       "html": "L'oratori aprofita tots els recursos de l'òpera, però sense escenari, i deixa un lloc molt important al <strong>cor</strong>, que pot representar el poble, els soldats o els fidels. Això el fa ideal per contar grans històries col·lectives, com l'èxode dels jueus o la vida de Jesús."
+      }
+     ]
+    },
+    {
+     "titol": "Händel a Londres",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Händel va descobrir l'oratori en anglès gairebé per necessitat. Les seves òperes italianes costaven molts doblers (els castrats cobraven fortunes) i el públic se n'havia cansat. Els oratoris, en canvi, eren en anglès, es podien fer a la Quaresma, no necessitaven decorats i el cor el formaven cantants locals. Va ser un èxit: el públic burgès s'hi sentia identificat, i les històries de l'Antic Testament es llegien com un reflex de la nació anglesa."
+      },
+      {
+       "tipus": "p",
+       "html": "<em>El Messies</em> és un cas especial: no conta una història amb personatges, sinó que medita sobre la vida de Crist amb textos bíblics. Händel el va compondre en unes tres setmanes, i l'estrena a Dublín es va fer a benefici d'hospitals i presons."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -598,6 +790,43 @@
      ]
     },
     {
+     "titol": "Un treballador incansable",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Com a Kantor de Leipzig, Bach tenia moltíssima feina: preparar la música de quatre esglésies, ensenyar llatí i música als alumnes de l'escola de Sant Tomàs, assajar amb ells i compondre una cantata nova gairebé cada setmana durant els primers anys. Els seus caps, l'ajuntament, el consideraven un empleat difícil i sovint discutien amb ell."
+      },
+      {
+       "tipus": "p",
+       "html": "Bach signava moltes partitures amb les inicials <strong>S. D. G.</strong> (<em>Soli Deo Gloria</em>, «Només a la glòria de Déu»): per a ell, la música era una manera de servir Déu i la comunitat."
+      }
+     ]
+    },
+    {
+     "titol": "Com escoltar una Passió",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "La Passió segons sant Mateu es cantava en dues parts, amb el sermó al mig: la durada total de la celebració podia superar les quatre hores! Per seguir-la, és útil identificar qui parla en cada moment:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "Quan sentim el <strong>tenor</strong> en recitatiu sec, és l'Evangelista que narra.",
+        "Les paraules de <strong>Jesús</strong> (un baix) van acompanyades de cordes llargues que l'envolten com un halo: Bach el distingeix musicalment de tots els altres.",
+        "Quan el <strong>cor</strong> canta frases curtes i agitades, és la multitud (<em>turba</em>) que crida.",
+        "Quan el cor canta un <strong>coral</strong> lent i homofònic, és la comunitat de fidels que reflexiona."
+       ]
+      },
+      {
+       "tipus": "p",
+       "html": "Aquesta barreja de narració, drama i meditació fa de la Passió una obra única: és teatre sense escena, una òpera per a l'església."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -667,6 +896,34 @@
      ]
     },
     {
+     "titol": "Villancicos: festa a la catedral",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "El <strong>villancico</strong> barroc no és el que avui entenem per «nadala». Era una peça religiosa en llengua vulgar, amb una estructura de <strong>tornada</strong> i <strong>cobles</strong>, que es cantava a les catedrals en les grans festes. Molts eren autèntiques petites obres de teatre, amb personatges populars: pastors, gallecs, portuguesos, gitanos o persones negres, imitant la seva manera de parlar, sovint amb un humor que avui veim com a caricatura."
+      },
+      {
+       "tipus": "p",
+       "html": "Els mestres de capella n'havien de compondre de nous cada any, i les catedrals en guarden milers als seus arxius. També a les catedrals de la Corona d'Aragó, com València, Barcelona o Palma, se'n cantaven, i alguns eren en català."
+      }
+     ]
+    },
+    {
+     "titol": "Mestissatge musical",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "A Amèrica, la música va ser una eina de l'evangelització, però també un espai de trobada. Les missions dels jesuïtes al Paraguai i a Bolívia van formar orquestres i cors indígenes que construïen els seus propis instruments i copiaven partitures. Alguns músics indígenes i mestissos van arribar a ser mestres de capella."
+      },
+      {
+       "tipus": "p",
+       "html": "Dels ritmes que van creuar l'Atlàntic en les dues direccions en neixen danses com la <strong>xacona</strong> o la <strong>sarabanda</strong>, que van començar com a danses populars, considerades atrevides, i van acabar convertides en danses aristocràtiques de les suites europees."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -730,6 +987,30 @@
      ]
     },
     {
+     "titol": "Per què no les coneixíem?",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Si les compositores barroques van tenir èxit en vida, per què han estat oblidades? Hi ha diverses raons: les dones no tenien càrrecs fixos, per tant no deixaven arxius ni deixebles que conservassin la seva música; moltes compositores de convent escrivien només per a la seva comunitat; i els historiadors del segle XIX, que van construir el «cànon» dels grans compositors, gairebé no les van tenir en compte."
+      },
+      {
+       "tipus": "p",
+       "html": "Avui, gràcies a la musicologia i als intèrprets que han recuperat aquestes partitures, podem tornar a escoltar-les i descobrir que la seva música té la mateixa qualitat que la dels seus contemporanis."
+      }
+     ]
+    },
+    {
+     "titol": "Els convents, un espai de música",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Per a moltes dones del segle XVII, el convent era l'únic lloc on podien dedicar-se seriosament a la música. A Itàlia, les monges dels convents de Milà o de Bolonya cantaven amb tanta qualitat que la gent hi anava a escoltar-les, i els bisbes, de vegades, intentaven prohibir-ho. Una d'elles, <strong>Isabella Leonarda</strong> (1620-1704), de Novara, va publicar prop de dues-centes obres i va ser de les primeres dones a publicar sonates instrumentals."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -782,6 +1063,27 @@
     }
    ],
    "seccions": [
+    {
+     "titol": "Preguntes per repassar",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Abans de passar al segon trimestre, comprovau que sabeu respondre:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "Què és el baix continu i quins instruments el toquen?",
+        "Què és un afecte i amb quins recursos l'expressa la música?",
+        "Quina diferència hi ha entre recitatiu i ària? I què és una ària da capo?",
+        "En què es diferencia l'òpera francesa de la italiana?",
+        "Què tenen en comú i què diferencia l'òpera, l'oratori, la cantata i la Passió?",
+        "Quin recurs musical comparteixen el Lamento della ninfa, el Lament de Dido i el Che si può fare?"
+       ]
+      }
+     ]
+    },
     {
      "titol": "Repàs del trimestre",
      "escoltem": true,
@@ -859,6 +1161,40 @@
         "<strong>L&#x27;orgue</strong>, el gran instrument de les esglésies.",
         "<strong>Vent:</strong> la flauta de bec i la travessera, l&#x27;oboè, el fagot, la trompa natural i la trompeta natural, sense pistons."
        ]
+      }
+     ]
+    },
+    {
+     "titol": "Un so diferent del d'avui",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Si escoltau un violí barroc al costat d'un de modern, notareu la diferència: el barroc té cordes de <strong>budell</strong> (no de metall), un mànec més curt i menys inclinat, i un arc lleuger, amb la corba cap enfora. El resultat és un so més dolç, amb menys volum i més articulat. Els violinistes barrocs no feien servir el <strong>vibrato</strong> constantment, sinó com un ornament puntual."
+      },
+      {
+       "tipus": "p",
+       "html": "Molts violins de Stradivari i de Guarneri que es toquen avui als grans auditoris van ser modificats al segle XIX perquè sonassin més fort en sales grans. Des dels anys 1960-1970, el moviment de la <strong>interpretació historicista</strong> ha recuperat els instruments originals (o còpies) i les maneres de tocar de cada època."
+      }
+     ]
+    },
+    {
+     "titol": "L'afinació i el diapasó",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Al Barroc no hi havia un la de referència fix: cada ciutat o cada església tenia el seu. Avui, per convenció, molts conjunts barrocs afinen el la a <strong>415 Hz</strong>, gairebé un semitò més baix que el la modern (440 Hz). Per això, quan escoltau una gravació amb instruments d'època, l'obra pot sonar una mica més greu del que esperàveu."
+      }
+     ]
+    },
+    {
+     "titol": "El clavecí i els seus parents",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "El clavecí té una o dues manuals (teclats) i diversos jocs de cordes que el clavecinista pot combinar per canviar el color i la intensitat. Com que no pot fer crescendos, els clavecinistes juguen amb l'<strong>articulació</strong>, els <strong>ornaments</strong> i els arpegis per donar expressió. Hi havia també instruments més petits de la mateixa família, com l'<strong>espineta</strong> i el <strong>virginal</strong>, molt habituals a les cases."
       }
      ]
     },
@@ -960,6 +1296,34 @@
      ]
     },
     {
+     "titol": "Corelli, el model",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Corelli és important no tant per la quantitat com per la <strong>qualitat i la influència</strong> de la seva música. Les seves sonates i concerts es van reeditar desenes de vegades i tots els violinistes d'Europa hi aprenien. Va fixar una manera de tocar el violí elegant i cantable, i va consolidar l'ús de la <strong>tonalitat</strong> major i menor amb progressions d'acords clares."
+      },
+      {
+       "tipus": "p",
+       "html": "Una de les seves aportacions més característiques són les <strong>progressions</strong>: un mateix dibuix musical que es repeteix pujant o baixant per graus, com una escala d'acords. Les sentireu sovint a Corelli, Vivaldi, Händel i Bach: és una de les «empremtes digitals» del Barroc tardà."
+      }
+     ]
+    },
+    {
+     "titol": "Com funciona el concerto grosso",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Imaginau una conversa entre un petit grup d'amics (el concertino) i una multitud (el tutti). De vegades parlen tots alhora, amb molta força; de vegades els solistes parlen sols, més suaument i amb més detall. Aquest joc de <strong>contrastos de dinàmica i de textura</strong> s'anomena <em>terrassa dinàmica</em>: el volum canvia per blocs, no gradualment."
+      },
+      {
+       "tipus": "p",
+       "html": "El concerto grosso de Corelli normalment té quatre o més moviments, alternant lents i ràpids, com la sonata da chiesa. Més tard, Händel i Bach adoptaran aquest model; i Vivaldi el transformarà en el concert solista en tres moviments, que veurem a la propera sessió."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1047,6 +1411,43 @@
      ]
     },
     {
+     "titol": "La Pietà, una escola de música",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "L'Ospedale della Pietà acollia infants abandonats. Els al·lots aprenien un ofici i se n'anaven als 16 anys, però les nines podien quedar-s'hi tota la vida. Les que tenien talent musical rebien una formació excel·lent i formaven el <strong>coro</strong>, una orquestra i un cor que actuaven darrere d'unes reixes a la capella. Els viatgers que passaven per Venècia en parlaven amb admiració: algunes de les intèrprets eren autèntiques virtuoses."
+      },
+      {
+       "tipus": "p",
+       "html": "Vivaldi hi va ser professor de violí i després <em>maestro de' concerti</em>. Necessitava obres noves constantment per a les festes i els concerts, i això explica en part la seva enorme producció."
+      }
+     ]
+    },
+    {
+     "titol": "La forma ritornello pas a pas",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Escoltar un concert de Vivaldi és com seguir un mapa. El <strong>ritornello</strong> és el «lloc conegut» que torna; els <strong>episodis</strong> són les excursions del solista. Fixau-vos en:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "El ritornello inicial, tot sencer, a la tonalitat principal.",
+        "El primer episodi: el solista toca figures virtuoses, sovint noves, amb un acompanyament lleuger.",
+        "Retorns del ritornello, sovint més curts i en altres tonalitats (a la dominant, a la relativa...).",
+        "El ritornello final, de nou sencer i a la tonalitat principal: tornam a casa."
+       ]
+      },
+      {
+       "tipus": "p",
+       "html": "Aquesta alternança de tornada i contrast prepara el camí per a la forma sonata del Classicisme. I va influir tant que Bach va transcriure per a clavecí i orgue diversos concerts de Vivaldi per aprendre'n."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1125,6 +1526,39 @@
       {
        "tipus": "p",
        "html": "També hi havia suites per a orquestra, que començaven amb una <strong>obertura francesa</strong>. La <strong>Música aquàtica</strong> de Händel (1717) es va tocar en unes barques al riu Tàmesi, a Londres, per acompanyar un passeig del rei Jordi I. Diuen que al rei li va agradar tant que la va fer repetir diverses vegades."
+      }
+     ]
+    },
+    {
+     "titol": "Com es reconeix cada dansa",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Tot i que les danses de la suite ja no es ballaven, cada una conserva un ritme característic que ajuda a reconèixer-la:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "<strong>Allemanda</strong>: comença normalment amb una nota curta abans del primer temps (anacrusi) i té un moviment fluid de semicorxeres, com si caminàs tranquil·lament.",
+        "<strong>Courante</strong>: en ternari, de vegades amb ambigüitats entre 3/2 i 6/4 (hemiolies), cosa que li dona un caràcter ondulant.",
+        "<strong>Sarabanda</strong>: lenta, amb un accent característic al <strong>segon temps</strong> del compàs. És la dansa més expressiva de la suite.",
+        "<strong>Giga</strong>: ràpida, en compassos com 6/8 o 12/8, sovint amb entrades en imitació, com una petita fuga."
+       ]
+      }
+     ]
+    },
+    {
+     "titol": "De dansa atrevida a dansa noble",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "La sarabanda té una història curiosa. Al segle XVI era una dansa popular d'origen hispanoamericà, ràpida i considerada tan provocativa que es va arribar a prohibir a Castella el 1583. Un segle després, a França, s'havia convertit en una dansa lenta, solemne i elegant. Les danses canvien de caràcter quan canvien de país i de classe social."
+      },
+      {
+       "tipus": "p",
+       "html": "La suite és també un exemple del caràcter <strong>internacional</strong> de la música barroca: en una sola obra s'ajunten danses alemanyes, franceses, hispàniques i angleses."
       }
      ]
     },
@@ -1212,6 +1646,39 @@
      ]
     },
     {
+     "titol": "Com seguir una fuga",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "La fuga pot semblar complicada, però amb una mica de pràctica és un joc de detectius. La clau és aprendre bé el <strong>subjecte</strong>: escoltau-lo al principi i cantau-lo mentalment. Després, el vostre objectiu és reconèixer-lo cada vegada que torna, sigui a la veu aguda, al mig o al baix."
+      },
+      {
+       "tipus": "p",
+       "html": "Els compositors feien servir trucs per mantenir l'interès:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "<strong>Stretto</strong>: les entrades del subjecte es trepitgen; una veu comença abans que l'anterior hagi acabat. Crea tensió i sol aparèixer cap al final.",
+        "<strong>Aumentació</strong> i <strong>disminució</strong>: el subjecte apareix amb notes el doble de llargues o la meitat de curtes.",
+        "<strong>Inversió</strong>: el subjecte apareix capgirat, com en un mirall (el que pujava, baixa).",
+        "<strong>Pedal</strong>: una nota greu llarga, sovint al pedaler de l'orgue, mentre les altres veus continuen."
+       ]
+      }
+     ]
+    },
+    {
+     "titol": "Tocata, preludi i fuga",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Sovint la fuga va precedida d'una peça més lliure: un <strong>preludi</strong>, una <strong>tocata</strong> o una <strong>fantasia</strong>. Aquestes peces tenen un caràcter d'improvisació, amb escales, acords i passatges virtuosos, i contrasten amb el rigor de la fuga. La parella «peça lliure + fuga» és una de les combinacions favorites del Barroc alemany."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1281,6 +1748,34 @@
       {
        "tipus": "p",
        "html": "Bach sintetitza tot el que havia après: el concert italià de Vivaldi (del qual va transcriure concerts), la suite francesa, la fuga alemanya i el coral luterà. Per això se&#x27;l considera el gran sintetitzador del Barroc. En vida, però, era més conegut com a organista que com a compositor, i a finals de la seva vida el seu estil semblava antic."
+      }
+     ]
+    },
+    {
+     "titol": "Afinar no és tan fàcil",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Si pujam per <strong>cinquenes pures</strong> (do-sol-re-la...) dotze vegades, hauríem de tornar al do de partida, set octaves més amunt. Però no hi arribam exactament: ens passam una mica. Aquesta petita diferència s'anomena <strong>coma pitagòrica</strong>. Tots els sistemes d'afinació són maneres diferents de repartir aquest «sobrant»."
+      },
+      {
+       "tipus": "p",
+       "html": "Al Renaixement es feia servir molt el <strong>temperament mesotònic</strong>, amb terceres molt pures i dolces en les tonalitats senzilles, però amb un interval horrible, la «quinta del llop», en les tonalitats llunyanes. Els <strong>temperaments irregulars</strong> del Barroc tardà permetien tocar en totes les tonalitats, però cada una conservava un color propi. Per això, quan Bach escriu en totes les tonalitats, cada preludi tenia un caràcter diferent. Avui, amb el temperament igual, totes les tonalitats sonen igual de bé... i una mica igual de desafinades."
+      }
+     ]
+    },
+    {
+     "titol": "L'Ofrena musical i l'Art de la fuga",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "El 1747, Bach va visitar el rei Frederic II de Prússia, que era flautista. El rei li va proposar un tema i li va demanar que improvisàs una fuga. Bach ho va fer, i quan va tornar a casa en va escriure tota una col·lecció, l'<strong>Ofrena musical</strong>, amb cànons, fugues i una sonata."
+      },
+      {
+       "tipus": "p",
+       "html": "La seva darrera gran obra, <strong>L'art de la fuga</strong>, explora totes les possibilitats d'un sol tema. La darrera fuga queda inacabada: en un dels temes, Bach fa servir les notes del seu nom (en notació alemanya, B-A-C-H = si♭-la-do-si). Bach va morir el 1750, i amb ell es tanca simbòlicament el Barroc."
       }
      ]
     },
@@ -1368,6 +1863,41 @@
      ]
     },
     {
+     "titol": "Dos camins: Bach i Händel",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Bach i Händel van néixer el mateix any, a uns 130 quilòmetres de distància, però mai no es van conèixer. Les seves vides mostren dues maneres de ser músic al segle XVIII:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "<strong>Bach</strong>: treballa sempre a Alemanya, per a l'església o per a corts petites; la seva música és molt elaborada i, en vida, poc coneguda fora del seu entorn.",
+        "<strong>Händel</strong>: viatja, es fa anglès (el 1727 obté la nacionalitat), triomfa davant un gran públic i és famós a tot Europa. Escriu una música més directa, pensada per impressionar."
+       ]
+      },
+      {
+       "tipus": "p",
+       "html": "Curiosament, tots dos van acabar la vida quasi cecs, i tots dos van ser operats pel mateix oftalmòleg ambulant, John Taylor, amb resultats desastrosos."
+      }
+     ]
+    },
+    {
+     "titol": "Scarlatti i la guitarra",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Les sonates de Scarlatti són un laboratori d'idees. Sovint tenen <strong>forma binària</strong> (dues parts que es repeteixen) i dins hi trobam tècniques molt modernes per a l'època: creuaments de mans, salts enormes, notes repetides ràpides i <strong>acciaccature</strong>, acords dissonants que imiten el rasgueig de la guitarra."
+      },
+      {
+       "tipus": "p",
+       "html": "Scarlatti va viure prop de trenta anys a la Península, i la música popular que hi va sentir (guitarres, castanyoles, cants andalusos) es nota a les seves sonates. És un bon exemple de com un músic italià es va deixar influir per la cultura del país on vivia."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1447,6 +1977,43 @@
      ]
     },
     {
+     "titol": "L'estil galant",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "La paraula <em>galant</em> volia dir elegant, refinat, de bon gust. La música galant té:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "Melodies curtes i agradables, amb moltes repeticions i petits ornaments.",
+        "Un acompanyament senzill, sovint d'acords repetits o desplegats.",
+        "Un ritme harmònic lent: els acords canvien poc a poc.",
+        "Frases regulars, de dos i quatre compassos, que es poden seguir fàcilment."
+       ]
+      },
+      {
+       "tipus": "p",
+       "html": "És una música pensada per agradar i entretenir, no per impressionar ni per fer pensar. És la música de salons, de concerts privats i dels aficionats que tocaven a casa."
+      }
+     ]
+    },
+    {
+     "titol": "L'estil sensible",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "A Alemanya, alguns músics, com <strong>Carl Philipp Emanuel Bach</strong>, fill de Johann Sebastian, buscaven una altra cosa: una música que expressàs sentiments íntims i canviants, amb sorpreses, silencis i canvis bruscs. És l'<em>Empfindsamer Stil</em>, l'«estil sensible». Si al Barroc una peça tenia un sol afecte, ara les emocions canvien en pocs compassos."
+      },
+      {
+       "tipus": "p",
+       "html": "L'estil galant i l'estil sensible són els dos grans afluents del Classicisme. Haydn deia que havia après moltíssim de C. P. E. Bach."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1503,6 +2070,29 @@
     }
    ],
    "seccions": [
+    {
+     "titol": "Preguntes per repassar",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Comprovau que sabeu respondre:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "Quines diferències hi ha entre un violí barroc i un de modern? I entre el clavecí i el piano?",
+        "Què és una sonata a tres? Quants músics la toquen?",
+        "Què és el concertino i què és el ripieno?",
+        "Explicau la forma ritornello amb l'exemple de La primavera.",
+        "Quines són les quatre danses bàsiques de la suite i com es reconeixen?",
+        "Què és el subjecte, la resposta i l'exposició d'una fuga?",
+        "Per què es diu que Bach és un gran sintetitzador?",
+        "Quines característiques té l'estil galant?"
+       ]
+      }
+     ]
+    },
     {
      "titol": "Repàs del trimestre",
      "escoltem": true,
@@ -1588,6 +2178,30 @@
         "<strong>Formes clares</strong>, sobretot la forma sonata.",
         "El <strong>piano</strong> substitueix el clavecí, perquè permet tocar fort (<em>forte</em>) i fluix (<em>piano</em>)."
        ]
+      }
+     ]
+    },
+    {
+     "titol": "Un nou públic",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Al Classicisme canvia qui escolta música i on. Fins ara, la música depenia sobretot de l'<strong>església</strong> i de les <strong>corts</strong>. A partir de mitjan segle XVIII, a ciutats com Londres, París o Viena apareixen els <strong>concerts públics</strong>: qualsevol persona que pugui pagar una entrada hi pot anar. A París, el <em>Concert Spirituel</em> (fundat el 1725) oferia concerts quan els teatres tancaven per festes religioses."
+      },
+      {
+       "tipus": "p",
+       "html": "També creix el mercat de la <strong>partitura impresa</strong>. Les famílies burgeses compren un piano i partitures perquè les filles i els fills aprenguin a tocar: una bona educació incloïa la música. Els compositors comencen a escriure obres fàcils per a aficionats, i els editors es fan rics. Aquesta demanda explica la claredat i l'equilibri de molta música clàssica: havia de ser agradable de tocar i d'escoltar."
+      }
+     ]
+    },
+    {
+     "titol": "Viena, capital de la música",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Els tres grans noms del Classicisme, <strong>Haydn, Mozart i Beethoven</strong>, van coincidir a Viena, la capital de l'imperi austríac. Per això sovint es parla del «Classicisme vienès». Viena era una ciutat cosmopolita, on convivien influències italianes, alemanyes, txeques i hongareses, i on la noblesa competia per tenir els millors músics."
       }
      ]
     },
@@ -1678,6 +2292,38 @@
      ]
     },
     {
+     "titol": "Per què la forma sonata funciona",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "La forma sonata es basa en una idea molt potent: el contrast entre <strong>dues tonalitats</strong>. Quan el segon tema apareix en una tonalitat nova (normalment la de la dominant, o la relativa major si l'obra és en menor), l'oient sent que hem sortit de casa. El desenvolupament ens fa viatjar encara més lluny i genera inestabilitat. A la reexposició, el segon tema torna, però ara a la tonalitat principal: el conflicte es resol."
+      },
+      {
+       "tipus": "p",
+       "html": "No és un motlle rígid, sinó un <strong>esquema dramàtic</strong>. Cada compositor el fa servir a la seva manera: Haydn de vegades fa servir el mateix tema per a les dues zones; Mozart hi posa molts temes cantables; Beethoven allargarà el desenvolupament i la coda fins a fer-los gegants."
+      }
+     ]
+    },
+    {
+     "titol": "Altres formes del Classicisme",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "llista",
+       "items": [
+        "<strong>Rondó</strong>: un tema principal que torna diverses vegades, alternant amb seccions diferents (A B A C A...). Ideal per a finals alegres.",
+        "<strong>Tema i variacions</strong>: una melodia senzilla es presenta i després es transforma: ornaments, canvis de mode, de ritme, d'instrument...",
+        "<strong>Minuet i trio</strong>: una dansa en ternari (A), un trio contrastant (B) i el retorn del minuet (A)."
+       ]
+      },
+      {
+       "tipus": "p",
+       "html": "Saber reconèixer aquestes formes ens ajuda a no perdre'ns: sabem què esperar i gaudim quan el compositor ens sorprèn."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1752,6 +2398,34 @@
      ]
     },
     {
+     "titol": "Una vida entre dos mons",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "La vida de Haydn mostra el pas del vell sistema al nou. Durant la major part de la seva carrera va ser un <strong>músic de cort</strong>: el contracte amb els Esterházy especificava que havia de compondre el que li demanassin, no podia vendre la seva música sense permís i havia de presentar-se cada dia a rebre ordres. Però, amb el temps, la seva fama va créixer tant que els editors de tot Europa publicaven les seves obres."
+      },
+      {
+       "tipus": "p",
+       "html": "Quan el 1790 el príncep Nikolaus va morir, l'empresari <strong>Johann Peter Salomon</strong> el va convidar a Londres. Allà Haydn va dirigir les seves dotze darreres simfonies (les «Londinenques») davant un públic que pagava entrada, i va guanyar en pocs mesos més doblers que en anys de servei. Va ser un dels primers compositors a viure com una celebritat internacional."
+      }
+     ]
+    },
+    {
+     "titol": "L'humor de Haydn",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "A Haydn li agradava jugar amb les expectatives de l'oient. Sabia que el públic coneixia les convencions (com acaba una frase, quan arriba un tema) i les trencava amb enginy: silencis inesperats, falsos finals, canvis sobtats de dinàmica o temes que comencen «pel final». Al quartet <em>La broma</em> (op. 33 n. 2), el final s'atura tantes vegades que el públic no sap quan aplaudir."
+      },
+      {
+       "tipus": "p",
+       "html": "La simfonia clàssica sol tenir quatre moviments: un <strong>allegro</strong> en forma sonata (sovint amb una introducció lenta), un moviment <strong>lent</strong>, un <strong>minuet</strong> i un <strong>final</strong> ràpid. Haydn va fixar aquest model."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1817,6 +2491,42 @@
       {
        "tipus": "p",
        "html": "<strong>Luigi Boccherini</strong> (1743-1805) va ser un violoncel·lista italià que va passar la major part de la vida a <strong>Madrid</strong>, al servei de l&#x27;infant Lluís de Borbó i d&#x27;altres nobles. Va escriure centenars d&#x27;obres de cambra, especialment quintets de corda amb dos violoncels, i la seva música està plena de colors inspirats en la vida de Madrid."
+      }
+     ]
+    },
+    {
+     "titol": "Música per tocar, no només per escoltar",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Al Classicisme, molta música de cambra no s'escrivia per a concerts, sinó per al plaer dels mateixos intèrprets. Nobles i burgesos aficionats es reunien a casa per tocar quartets, i alguns eren molt bons. Per això les obres havien de ser interessants per a tots els músics, no només per al primer violí."
+      },
+      {
+       "tipus": "p",
+       "html": "Mozart, per exemple, tocava la viola en sessions de quartet amb Haydn i altres compositors. Els seus sis quartets dedicats a Haydn són fruit d'aquest diàleg: Mozart hi va treballar molt, cosa poc habitual en ell, i en la dedicatòria els anomena «fruit d'un llarg i laboriós esforç»."
+      }
+     ]
+    },
+    {
+     "titol": "Com escoltar un quartet",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "En un quartet barroc, el violoncel feia sobretot de baix continu. En el quartet clàssic, els quatre instruments són <strong>personatges</strong> que es passen les idees. Escoltant, fixau-vos en:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "Qui porta la melodia en cada moment?",
+        "Quan un instrument acaba una frase, quin la contesta?",
+        "Hi ha moments en què tots toquen junts, amb el mateix ritme (homofonia), i d'altres en què cada un fa una cosa diferent (contrapunt)?"
+       ]
+      },
+      {
+       "tipus": "p",
+       "html": "Goethe deia que escoltar un quartet era com sentir conversar quatre persones intel·ligents: un aprèn alguna cosa de cada una."
       }
      ]
     },
@@ -1896,6 +2606,34 @@
      ]
     },
     {
+     "titol": "Un músic independent",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "El 1781, Mozart va trencar amb l'arquebisbe Colloredo de Salzburg, que el tractava com un criat (literalment: menjava amb els cuiners i els lacais). A Viena va intentar viure com a <strong>músic lliure</strong>: organitzava concerts per subscripció (els <em>Akademien</em>), on estrenava els seus concerts per a piano; venia les obres als editors; donava classes; i escrivia òperes per encàrrec."
+      },
+      {
+       "tipus": "p",
+       "html": "Durant uns anys li va anar molt bé, però a finals dels anys 1780 la guerra amb Turquia va fer que molts nobles deixassin Viena, i els ingressos de Mozart van caure. Contra el que diu la llegenda, no va morir en la misèria absoluta, però sí amb deutes. Va ser enterrat en una tomba comuna, com era habitual a Viena aleshores per a la majoria de la població."
+      }
+     ]
+    },
+    {
+     "titol": "La cadència",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Al primer moviment del concert clàssic, cap al final, l'orquestra s'atura en un acord en suspens i el solista toca sol: és la <strong>cadència</strong>. Originalment s'improvisava, i era el moment per lluir la tècnica i la imaginació del solista, jugant amb els temes del moviment. Quan el solista acaba amb un trill llarg, l'orquestra torna per tancar el moviment."
+      },
+      {
+       "tipus": "p",
+       "html": "Mozart va deixar escrites algunes cadències per als seus alumnes. Més endavant, Beethoven començarà a escriure-les sempre, perquè no es fiava de la improvisació dels altres."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -1958,6 +2696,34 @@
       {
        "tipus": "p",
        "html": "Una de les grans innovacions de Mozart són els <strong>finals d&#x27;acte</strong>: grans escenes on molts personatges canten alhora, cada un amb les seves emocions, mentre l&#x27;acció avança."
+      }
+     ]
+    },
+    {
+     "titol": "Mozart i Da Ponte",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "<strong>Lorenzo Da Ponte</strong> (1749-1838) va tenir una vida de novel·la: nascut jueu a Itàlia, es va convertir al catolicisme, va ser capellà, va ser expulsat de Venècia per escàndols amorosos, va treballar com a poeta del teatre imperial de Viena i va acabar a Nova York, on va ser professor de literatura italiana a la universitat de Columbia."
+      },
+      {
+       "tipus": "p",
+       "html": "Amb Mozart van formar un equip extraordinari. Els seus llibrets tenen personatges complexos i situacions on la comèdia es barreja amb el drama: a <em>Don Giovanni</em>, el protagonista és un seductor divertit i alhora un home cruel, que acaba arrossegat a l'infern per l'estàtua d'un home que ha matat."
+      }
+     ]
+    },
+    {
+     "titol": "La música dels conjunts",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "A l'òpera seria, cada personatge cantava sobretot àries en solitari. Mozart, en canvi, és un mestre dels <strong>conjunts</strong> (duos, trios, sextets...), on diversos personatges canten alhora, cada un amb el seu caràcter i les seves emocions. La música li permet fer el que el teatre parlat no pot: que tothom parli a la vegada i el públic ho entengui tot."
+      },
+      {
+       "tipus": "p",
+       "html": "Els <strong>finals d'acte</strong> són el punt culminant: el final del segon acte de <em>Les noces de Fígaro</em> dura uns vint minuts, sense interrupcions, amb personatges que entren i surten i una tensió que creix fins al caos final."
       }
      ]
     },
@@ -2025,6 +2791,30 @@
       {
        "tipus": "p",
        "html": "També a Espanya es desenvolupa la <strong>tonadilla escènica</strong>, breus peces teatrals cantades, amb personatges populars de Madrid, que es feien entre els actes de les obres de teatre."
+      }
+     ]
+    },
+    {
+     "titol": "La música a l'Espanya del segle XVIII",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Amb l'arribada dels Borbons (1700), la cort de Madrid s'omple de músics italians: Farinelli hi va passar més de vint anys, Scarlatti hi va escriure les seves sonates i Boccherini hi va compondre gran part de la seva obra. L'òpera italiana dominava els teatres reials."
+      },
+      {
+       "tipus": "p",
+       "html": "Com a reacció, es van desenvolupar gèneres propis en castellà: la <strong>tonadilla escènica</strong>, la <strong>sarsuela</strong> renovada per autors com el dramaturg Ramón de la Cruz, i les cançons i danses populars com el <strong>fandango</strong> o la <strong>seguidilla</strong>, que fascinaven els viatgers estrangers."
+      }
+     ]
+    },
+    {
+     "titol": "I a casa nostra?",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "A les Illes, la vida musical se centrava en la <strong>catedral de Mallorca</strong>, els convents i algunes cases nobles de Palma. La capella de música de la catedral tenia cantors, organistes i ministrers, i els seus arxius conserven obres de mestres de capella locals. També els <strong>orgues</strong> de moltes parròquies de Mallorca es van construir o ampliar en aquesta època, alguns dels quals encara es conserven."
       }
      ]
     },
@@ -2111,6 +2901,42 @@
      ]
     },
     {
+     "titol": "Un artista lliure",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Beethoven va ser un dels primers compositors que es va veure a si mateix com un <strong>artista</strong>, i no com un artesà al servei d'un senyor. El 1809, tres nobles de Viena (l'arxiduc Rodolf i els prínceps Lobkowitz i Kinsky) van signar un contracte per pagar-li una pensió anual només perquè es quedàs a Viena i continuàs component, sense cap obligació. Era una situació nova: el músic rebia doblers pel seu talent, no pels seus serveis."
+      },
+      {
+       "tipus": "p",
+       "html": "La sordesa el va aïllar socialment. Des de 1818 es comunicava amb els altres a través dels <strong>quaderns de conversa</strong>, on els visitants escrivien les preguntes. Se'n conserven uns 140, i són una font extraordinària sobre la seva vida."
+      }
+     ]
+    },
+    {
+     "titol": "Les tres etapes de Beethoven",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Tradicionalment, la seva obra es divideix en tres etapes:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "<strong>Primera etapa</strong> (fins a 1802): parteix de Haydn i Mozart, però ja amb un caràcter personal (Sonata «Patètica», primeres simfonies).",
+        "<strong>Etapa heroica</strong> (1803-1814): obres grans, de lluita i triomf (Simfonies 3 i 5, Concert per a piano n. 5 «Emperador», l'òpera <em>Fidelio</em>).",
+        "<strong>Darrera etapa</strong> (des de 1815): obres molt personals, introspectives i innovadores (Simfonia n. 9, darreres sonates i quartets)."
+       ]
+      },
+      {
+       "tipus": "p",
+       "html": "El curs que ve, a 6è, començarem precisament amb la Novena Simfonia i veurem com els romàntics el van convertir en el seu gran model."
+      }
+     ]
+    },
+    {
      "titol": "Escoltem",
      "escoltem": true,
      "contingut": [
@@ -2163,6 +2989,46 @@
     }
    ],
    "seccions": [
+    {
+     "titol": "Preguntes per repassar",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "p",
+       "html": "Comprovau que sabeu respondre:"
+      },
+      {
+       "tipus": "llista",
+       "items": [
+        "Quina relació hi ha entre la Il·lustració i la música clàssica?",
+        "Quines característiques té la música clàssica en comparació amb la barroca?",
+        "Explicau les tres parts de la forma sonata.",
+        "Quins instruments té l'orquestra clàssica?",
+        "Quina diferència hi ha entre la vida professional de Haydn i la de Mozart?",
+        "Què aporta Mozart a l'òpera?",
+        "Quins músics de la Península van triomfar a Europa al Classicisme?",
+        "Per què es diu que Beethoven fa de pont cap al Romanticisme?"
+       ]
+      }
+     ]
+    },
+    {
+     "titol": "Del Barroc al Classicisme en una taula",
+     "escoltem": false,
+     "contingut": [
+      {
+       "tipus": "llista",
+       "items": [
+        "<strong>Textura</strong>: del contrapunt i el baix continu a la melodia acompanyada.",
+        "<strong>Emocions</strong>: d'un afecte per peça a contrastos dins el mateix moviment.",
+        "<strong>Dinàmica</strong>: de les terrasses (fort/fluix per blocs) al crescendo i diminuendo.",
+        "<strong>Teclat</strong>: del clavecí al piano.",
+        "<strong>Formes</strong>: de la fuga, la suite i el ritornello a la forma sonata, el rondó i les variacions.",
+        "<strong>Públic</strong>: de l'església i la cort al concert públic i l'aficionat burgès."
+       ]
+      }
+     ]
+    },
     {
      "titol": "Repàs del trimestre",
      "escoltem": true,
