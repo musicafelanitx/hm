@@ -300,7 +300,7 @@ async function paginaCurs(clau) {
       carrega("sessions.json"), periodes(),
       carrega(`apunts/${clau}.json`).catch(() => ({ sessions: [] }))
     ]);
-    const ambApunts = new Set(apunts.sessions.map(a => a.numero));
+    const ambApunts = new Map(apunts.sessions.map(a => [a.numero, a]));
     const curs = dades[clau];
     if (!curs) throw new Error(`El curs «${clau}» no existeix a sessions.json`);
 
@@ -317,13 +317,9 @@ async function paginaCurs(clau) {
     const color = colors[0];
     const materials = `
       <div class="materials">
-        <a class="material" style="--color:${color}" href="${esc(curs.apunts)}" target="_blank" rel="noopener">
-          <span class="icona">${ICONES.apunts}</span>
-          <span><strong>Apunts complets</strong><span>Document amb tot el temari</span></span>
-        </a>
         <a class="material" style="--color:${colors[colors.length - 1]}" href="${esc(curs.diapositives)}" target="_blank" rel="noopener">
           <span class="icona">${ICONES.diapositives}</span>
-          <span><strong>Diapositives</strong><span>Carpeta amb totes les presentacions</span></span>
+          <span><strong>Diapositives</strong><span>Carpeta amb totes les presentacions del curs</span></span>
         </a>
       </div>`;
 
@@ -367,7 +363,7 @@ function colorTrimestre(t) {
   return colorDe(t.periode || t.sessions.find(s => s.periode)?.periode);
 }
 
-function targetaSessio(s, per, avui, proxima, colorBase, clau, ambApunts = new Set()) {
+function targetaSessio(s, per, avui, proxima, colorBase, clau, ambApunts = new Map()) {
   // Estat segons la data: feta (passada), pròxima (la següent) o futura
   const feta = s.data && s.data < avui;
   const esProxima = s === proxima;
@@ -382,23 +378,42 @@ function targetaSessio(s, per, avui, proxima, colorBase, clau, ambApunts = new S
   const numero = s.activitat
     ? `<span class="numero icona-activitat">${ICONA_ACTIVITAT}</span>`
     : `<span class="numero"><span class="ocult">Sessió </span>${dosDigits(s.numero)}</span>`;
-  const contingut = `
-    ${numero}
+
+  // Més informació de la sessió, treta del seu contingut: temes i obra clau
+  const a = teApunts ? ambApunts.get(s.numero) : null;
+  const temes = a ? a.seccions.map(x => x.titol).filter(t => !/^(escoltem|on érem\??)$/i.test(t.trim())) : [];
+  const detalls = a ? `
+      ${temes.length ? `<span class="temes">${temes.map(esc).join(" · ")}</span>` : ""}
+      ${a.obraClau?.obra ? `<span class="obra-sessio"><span class="estrella" aria-hidden="true">★</span><span class="ocult">Obra clau: </span>${a.obraClau.obra}</span>` : ""}` : "";
+
+  const textTitol = `<span class="titol">${esc(titol)}</span>`;
+  const info = (titolHtml) => `
     <span class="info">
       <span class="quan">${esc(quan)}${etiqueta}</span>
-      <span class="titol">${esc(titol)}</span>
+      ${titolHtml}
       ${s.subtitol ? `<span class="estat">${esc(s.subtitol)}</span>` : ""}
+      ${detalls}
     </span>`;
 
-  const classes = ["sessio", feta && "feta", esProxima && "proxima", !s.enllac && !s.activitat && !s.titol && "pendent", s.activitat && "activitat"].filter(Boolean).join(" ");
+  const classes = ["sessio", a && "ampliada", feta && "feta", esProxima && "proxima", !s.enllac && !s.activitat && !s.titol && "pendent", s.activitat && "activitat"].filter(Boolean).join(" ");
   if (teApunts) {
-    // La sessió té apunts a la web: la targeta hi porta (i des d'allà, a la presentació)
-    return `<li><a class="${classes}" style="--color:${color}" href="apunts.html?curs=${clau}&sessio=${s.numero}">${contingut}<span class="fletxa" title="Apunts de la sessió">${ICONES.apunts}</span></a></li>`;
+    // Tota la targeta porta a la pàgina de la sessió; el botó, directament a la presentació
+    const pagina = `apunts.html?curs=${clau}&sessio=${s.numero}`;
+    return `<li><div class="${classes}" style="--color:${color}">
+      ${numero}
+      <span class="cos-targeta">
+        ${info(`<a class="titol enllac-targeta" href="${pagina}">${esc(titol)}</a>`)}
+        <span class="accions-targeta">
+          <span class="accio-principal" aria-hidden="true">${ICONES.apunts}Contingut</span>
+          ${s.enllac ? `<a class="accio-diapos" href="${esc(s.enllac)}" target="_blank" rel="noopener">${ICONES.diapositives}Diapositives<span class="ocult"> de la sessió ${s.numero}</span></a>` : ""}
+        </span>
+      </span>
+    </div></li>`;
   }
   if (s.enllac) {
-    return `<li><a class="${classes}" style="--color:${color}" href="${esc(s.enllac)}" target="_blank" rel="noopener">${contingut}<span class="fletxa">${ICONES.fletxa}</span></a></li>`;
+    return `<li><a class="${classes}" style="--color:${color}" href="${esc(s.enllac)}" target="_blank" rel="noopener">${numero}${info(textTitol)}<span class="fletxa">${ICONES.fletxa}</span></a></li>`;
   }
-  return `<li><div class="${classes}" style="--color:${color}">${contingut}</div></li>`;
+  return `<li><div class="${classes}" style="--color:${color}">${numero}${info(textTitol)}</div></li>`;
 }
 
 /* ---------- Recursos ---------- */

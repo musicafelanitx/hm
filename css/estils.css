@@ -1190,3 +1190,39 @@ a.targeta:hover { border-color: #c9c6be; }
   .terme-glossari { text-decoration: none; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* ---------- Targetes de sessió ampliades (amb temes, obra clau i diapositives) ---------- */
+.sessions .sessio.ampliada { height: auto; min-height: 140px; align-items: flex-start; position: relative; }
+.sessio.ampliada:hover { background: var(--fons-suau); }
+.sessio.ampliada.feta:hover { background: #ececec; }
+.sessio.ampliada .numero { margin-top: 18px; }
+.sessio .cos-targeta { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.sessio .enllac-targeta { color: inherit; text-decoration: none; }
+.sessio .enllac-targeta::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
+.sessio .enllac-targeta:focus-visible { outline: none; }
+.sessio .enllac-targeta:focus-visible::after { outline: 3px solid var(--color); outline-offset: 2px; }
+.sessio .temes {
+  display: block; margin-top: 6px;
+  font-size: .85rem; line-height: 1.4; color: var(--text-suau);
+}
+.sessio .obra-sessio {
+  display: flex; gap: 6px; align-items: baseline; margin-top: 6px;
+  font-size: .88rem; line-height: 1.35; font-style: italic;
+}
+.sessio .obra-sessio .estrella { color: var(--color); font-style: normal; }
+.sessio.feta .obra-sessio, .sessio.feta .temes { color: #777; }
+.sessio.feta .obra-sessio .estrella { color: #9a9a9a; }
+.accions-targeta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.accions-targeta > * {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 36px; padding: 6px 12px; border-radius: 999px;
+  font-size: .85rem; font-weight: 700; text-decoration: none;
+}
+.accions-targeta svg { width: 16px; height: 16px; }
+.accio-principal { background: var(--color); color: #fff; }
+.accio-diapos {
+  position: relative; z-index: 1;
+  border: 1.5px solid var(--color); color: var(--color); background: var(--fons);
+}
+.accio-diapos:hover { background: color-mix(in srgb, var(--color) 10%, #fff); }
+.materials:has(> :only-child) { grid-template-columns: 1fr; }
